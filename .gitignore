@@ -1,0 +1,17 @@
+# Data and model files
+*.csv
+*.xlsx
+*.xls
+*.gz
+*.parquet
+*.pkl
+*.joblib
+
+# Notebook and Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+# Notebooks that load a pretrained model (02, 02a, 02b, 02c, 04, 04b) need:
+# scikit-learn==1.3.1 with Python 3.8-3.12
+# The other notebooks run with current library versions.
+pandas>=2.2
+numpy>=1.26
+scikit-learn==1.3.1
+matplotlib>=3.8
+seaborn>=0.13
+xgboost>=2.0
+lightgbm>=4.0
+imbalanced-learn>=0.12
+datasets>=2.0
+openpyxl>=3.1

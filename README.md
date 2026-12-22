@@ -58,9 +58,16 @@ A nutrient-based Random Forest model, originally trained on the Dutch LEDA datab
 
 Python · pandas · NumPy · scikit-learn · XGBoost · LightGBM · Hugging Face Datasets
 
+## Thesis Report & Research Poster
+
+- [Full Master's Thesis (PDF)](docs/Final_Report_Thesis.pdf)
+- [Research Poster (PDF)](docs/Thesis_Poster.pdf)
+
+The research poster provides a concise visual summary of the research questions, methodology, experiments, key findings, and conclusions.
+
 ## Repository Structure
 
-* `docs/` - Full thesis report (PDF)
+* `docs/` - Full thesis report and research poster (PDF)
 * `notebooks/` - The four complete notebooks, in the order they were developed (preprocessing and experiments). See the README in that folder for how they connect.
 * `key_experiments/` - Self-contained extracts of the main experiments, one experiment per file, so each result can be read on its own. See the README in that folder for an overview of the results.
 * `figures/` - Figures and plots

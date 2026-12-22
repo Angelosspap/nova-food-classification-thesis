@@ -61,7 +61,7 @@ Python · pandas · NumPy · scikit-learn · XGBoost · LightGBM · Hugging Face
 ## Thesis Report & Research Poster
 
 - [Full Master's Thesis (PDF)](docs/Final_Report_Thesis.pdf)
-- [Research Poster (PDF)](docs/Thesis_Poster.pdf)
+- [Research Poster (PDF)](docs/Final_Poster.pdf)
 
 The research poster provides a concise visual summary of the research questions, methodology, experiments, key findings, and conclusions.
 
